@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇺 澳大利亚 (Australia) 01 - 天宇"
+        "🇱🇰 LK 01 - 天宇",
+        "🇱🇰 LK 02 - 天宇",
+        "🇱🇰 LK 03 - 天宇",
+        "🇱🇰 LK 04 - 天宇"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01 - 天宇"
+        "🇱🇰 LK 01 - 天宇",
+        "🇱🇰 LK 02 - 天宇",
+        "🇱🇰 LK 03 - 天宇",
+        "🇱🇰 LK 04 - 天宇"
       ],
       "url": "https://www.google.com/generate_204"
     },
