@@ -6,38 +6,19 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - 天宇
   type: vless
-  server: 45.15.179.54
+  server: 146.185.242.74
   port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02 - 天宇
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - 天宇
-  type: vless
-  server: journal14.pocketfern.top
-  port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: journal14.pocketfern.top
+  servername: cedar74.tidecanvas.top
   network: ws
   ws-opts:
-    path: /api/editions/j14-de
+    path: /api/wash/v74-de
     headers:
-      Host: journal14.pocketfern.top
-- name: 🇷🇺 俄罗斯 (Russia) 04 - 天宇
+      Host: cedar74.tidecanvas.top
+- name: 🇷🇺 俄罗斯 (Russia) 02 - 天宇
   type: vless
   server: 168.113.137.79
   port: 443
@@ -58,8 +39,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - 天宇
   - 🇷🇺 俄罗斯 (Russia) 02 - 天宇
-  - 🇷🇺 俄罗斯 (Russia) 03 - 天宇
-  - 🇷🇺 俄罗斯 (Russia) 04 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -67,7 +46,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - 天宇
   - 🇷🇺 俄罗斯 (Russia) 02 - 天宇
-  - 🇷🇺 俄罗斯 (Russia) 03 - 天宇
-  - 🇷🇺 俄罗斯 (Russia) 04 - 天宇
 rules:
 - MATCH,PROXIES
