@@ -38,28 +38,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 04 - 天宇
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 05 - 天宇
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 06 - 天宇
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -72,13 +50,39 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 07 - 天宇
-  type: ss
+- name: 🇹🇭 TH 05 - 天宇
+  type: vmess
   server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 06 - 天宇
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 07 - 天宇
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇭 TH 08 - 天宇
   type: vmess
   server: 158.173.247.130
@@ -89,7 +93,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 09 - 天宇
   type: vmess
   server: 158.173.247.130
@@ -112,6 +116,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇭 TH 11 - 天宇
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 12 - 天宇
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -127,6 +149,8 @@ proxy-groups:
   - 🇹🇭 TH 08 - 天宇
   - 🇹🇭 TH 09 - 天宇
   - 🇹🇭 TH 10 - 天宇
+  - 🇹🇭 TH 11 - 天宇
+  - 🇹🇭 TH 12 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -142,5 +166,7 @@ proxy-groups:
   - 🇹🇭 TH 08 - 天宇
   - 🇹🇭 TH 09 - 天宇
   - 🇹🇭 TH 10 - 天宇
+  - 🇹🇭 TH 11 - 天宇
+  - 🇹🇭 TH 12 - 天宇
 rules:
 - MATCH,PROXIES
