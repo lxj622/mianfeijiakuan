@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 04 - 天宇
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 07 - 天宇
   type: vmess
   server: 147.136.86.6
@@ -92,50 +92,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 09 - 天宇
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 10 - 天宇
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 11 - 天宇
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 12 - 天宇
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -149,10 +105,6 @@ proxy-groups:
   - 🇳🇵 NP 06 - 天宇
   - 🇳🇵 NP 07 - 天宇
   - 🇳🇵 NP 08 - 天宇
-  - 🇳🇵 NP 09 - 天宇
-  - 🇳🇵 NP 10 - 天宇
-  - 🇳🇵 NP 11 - 天宇
-  - 🇳🇵 NP 12 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -166,9 +118,5 @@ proxy-groups:
   - 🇳🇵 NP 06 - 天宇
   - 🇳🇵 NP 07 - 天宇
   - 🇳🇵 NP 08 - 天宇
-  - 🇳🇵 NP 09 - 天宇
-  - 🇳🇵 NP 10 - 天宇
-  - 🇳🇵 NP 11 - 天宇
-  - 🇳🇵 NP 12 - 天宇
 rules:
 - MATCH,PROXIES
