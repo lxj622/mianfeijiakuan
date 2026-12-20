@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇹🇯 TJ 03 - 天宇
   type: vmess
   server: 186.241.190.6
@@ -36,51 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇹🇯 TJ 04 - 天宇
-  type: vmess
-  server: 186.241.190.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇹🇯 TJ 05 - 天宇
-  type: vmess
-  server: 186.241.190.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 186.241.190.8
-- name: 🇹🇯 TJ 06 - 天宇
-  type: vmess
-  server: 186.241.190.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇹🇯 TJ 07 - 天宇
-  type: vmess
-  server: 186.241.190.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 186.241.190.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,10 +45,6 @@ proxy-groups:
   - 🇹🇯 TJ 01 - 天宇
   - 🇹🇯 TJ 02 - 天宇
   - 🇹🇯 TJ 03 - 天宇
-  - 🇹🇯 TJ 04 - 天宇
-  - 🇹🇯 TJ 05 - 天宇
-  - 🇹🇯 TJ 06 - 天宇
-  - 🇹🇯 TJ 07 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -101,9 +53,5 @@ proxy-groups:
   - 🇹🇯 TJ 01 - 天宇
   - 🇹🇯 TJ 02 - 天宇
   - 🇹🇯 TJ 03 - 天宇
-  - 🇹🇯 TJ 04 - 天宇
-  - 🇹🇯 TJ 05 - 天宇
-  - 🇹🇯 TJ 06 - 天宇
-  - 🇹🇯 TJ 07 - 天宇
 rules:
 - MATCH,PROXIES
