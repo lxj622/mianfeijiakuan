@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - 天宇
-  type: vmess
-  server: 158.247.225.206
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 02 - 天宇
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -28,9 +17,20 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 02 - 天宇
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 03 - 天宇
   type: vmess
-  server: 141.164.34.105
+  server: 158.247.225.206
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -41,6 +41,17 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 04 - 天宇
   type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 05 - 天宇
+  type: vmess
   server: 158.247.233.85
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -50,29 +61,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 05 - 天宇
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 06 - 天宇
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 07 - 天宇
   type: vmess
   server: 141.164.34.105
   port: 1270
@@ -83,13 +72,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 08 - 天宇
-  type: ss
-  server: 158.247.233.85
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 07 - 天宇
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.247.225.206
+- name: 🇰🇷 韩国 (South Korea) 08 - 天宇
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 09 - 天宇
   type: vmess
   server: 158.247.225.206
@@ -102,19 +108,21 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 10 - 天宇
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 11 - 天宇
   type: vmess
-  server: 141.164.34.105
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -124,19 +132,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 12 - 天宇
-  type: vmess
+  type: ss
   server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 13 - 天宇
   type: vmess
-  server: 141.164.37.134
+  server: 141.164.34.105
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -154,6 +158,24 @@ proxies:
   udp: true
 - name: 🇰🇷 韩国 (South Korea) 15 - 天宇
   type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 16 - 天宇
+  type: ss
+  server: 158.247.233.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 17 - 天宇
+  type: vmess
   server: 141.164.54.56
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -162,34 +184,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇰🇷 韩国 (South Korea) 16 - 天宇
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 17 - 天宇
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 18 - 天宇
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 19 - 天宇
   type: vmess
   server: 141.164.34.105
   port: 1270
@@ -200,28 +207,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 19 - 天宇
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇰🇷 韩国 (South Korea) 20 - 天宇
   type: vmess
-  server: 158.247.233.85
-  port: 11371
+  server: 158.247.225.206
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.247.233.85
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 21 - 天宇
   type: vmess
   server: 158.247.233.85
@@ -232,41 +228,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 158.247.233.85
 - name: 🇰🇷 韩国 (South Korea) 22 - 天宇
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 23 - 天宇
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 24 - 天宇
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 25 - 天宇
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -279,9 +242,31 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 26 - 天宇
+- name: 🇰🇷 韩国 (South Korea) 23 - 天宇
   type: vmess
-  server: 158.247.225.206
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 24 - 天宇
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 25 - 天宇
+  type: vmess
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -289,7 +274,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.247.225.206
+  servername: 141.164.37.134
+- name: 🇰🇷 韩国 (South Korea) 26 - 天宇
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 27 - 天宇
   type: vmess
   server: 141.164.54.56
@@ -325,15 +321,15 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇰🇷 韩国 (South Korea) 30 - 天宇
   type: vmess
-  server: 141.164.54.56
-  port: 11371
+  server: 141.164.34.105
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇰🇷 韩国 (South Korea) 31 - 天宇
   type: vless
   server: 152.69.226.63
@@ -351,6 +347,50 @@ proxies:
   type: vmess
   server: 158.247.233.85
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 33 - 天宇
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 34 - 天宇
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 35 - 天宇
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 36 - 天宇
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -395,6 +435,10 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 30 - 天宇
   - 🇰🇷 韩国 (South Korea) 31 - 天宇
   - 🇰🇷 韩国 (South Korea) 32 - 天宇
+  - 🇰🇷 韩国 (South Korea) 33 - 天宇
+  - 🇰🇷 韩国 (South Korea) 34 - 天宇
+  - 🇰🇷 韩国 (South Korea) 35 - 天宇
+  - 🇰🇷 韩国 (South Korea) 36 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -432,5 +476,9 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 30 - 天宇
   - 🇰🇷 韩国 (South Korea) 31 - 天宇
   - 🇰🇷 韩国 (South Korea) 32 - 天宇
+  - 🇰🇷 韩国 (South Korea) 33 - 天宇
+  - 🇰🇷 韩国 (South Korea) 34 - 天宇
+  - 🇰🇷 韩国 (South Korea) 35 - 天宇
+  - 🇰🇷 韩国 (South Korea) 36 - 天宇
 rules:
 - MATCH,PROXIES
