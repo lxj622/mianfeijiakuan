@@ -12,14 +12,16 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇬 BG 02 - 天宇
-  type: vless
-  server: 78.232.32.197
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
+  servername: ''
 - name: 🇧🇬 BG 03 - 天宇
   type: vmess
   server: 82.22.99.15
@@ -30,16 +32,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.15
+  servername: None
 - name: 🇧🇬 BG 04 - 天宇
-  type: vless
-  server: 78.232.4.117
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
+  servername: 82.22.99.15
 proxy-groups:
 - name: PROXIES
   type: select
