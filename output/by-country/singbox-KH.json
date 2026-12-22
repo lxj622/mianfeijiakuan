@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - 天宇",
-        "🇰🇭 KH 02 - 天宇",
-        "🇰🇭 KH 03 - 天宇"
+        "🇰🇭 KH 01 - 天宇"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - 天宇",
-        "🇰🇭 KH 02 - 天宇",
-        "🇰🇭 KH 03 - 天宇"
+        "🇰🇭 KH 01 - 天宇"
       ],
       "url": "https://www.google.com/generate_204"
     },
