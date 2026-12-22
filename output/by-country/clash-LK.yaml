@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - 天宇
   type: vmess
-  server: 158.173.246.98
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 02 - 天宇
   type: ss
   server: 95.134.118.18
@@ -46,29 +46,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 05 - 天宇
   type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇰 LK 06 - 天宇
-  type: vmess
   server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 07 - 天宇
-  type: vmess
-  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -87,8 +65,6 @@ proxy-groups:
   - 🇱🇰 LK 03 - 天宇
   - 🇱🇰 LK 04 - 天宇
   - 🇱🇰 LK 05 - 天宇
-  - 🇱🇰 LK 06 - 天宇
-  - 🇱🇰 LK 07 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -99,7 +75,5 @@ proxy-groups:
   - 🇱🇰 LK 03 - 天宇
   - 🇱🇰 LK 04 - 天宇
   - 🇱🇰 LK 05 - 天宇
-  - 🇱🇰 LK 06 - 天宇
-  - 🇱🇰 LK 07 - 天宇
 rules:
 - MATCH,PROXIES
