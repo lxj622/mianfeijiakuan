@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - 天宇
   type: vless
-  server: 188.114.99.137
+  server: 104.21.33.59
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -20,48 +20,102 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - 天宇
   type: vless
-  server: 104.21.84.217
+  server: 104.21.0.1
   port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ws.holograms.media
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /tyxyws
     headers:
-      Host: ws.holograms.media
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 03 - 天宇
-  type: vmess
-  server: 104.18.37.116
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.18.41.190
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /sg-orcl
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 04 - 天宇
   type: vless
-  server: 104.21.84.217
+  server: 172.67.156.147
   port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ws.holograms.media
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /tyxyws
     headers:
-      Host: ws.holograms.media
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 05 - 天宇
+  type: vless
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 06 - 天宇
+  type: vless
+  server: 188.114.99.137
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 07 - 天宇
+  type: vless
+  server: 188.114.99.0
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 08 - 天宇
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -71,6 +125,10 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - 天宇
   - 🌐 其他地区 (Other) 03 - 天宇
   - 🌐 其他地区 (Other) 04 - 天宇
+  - 🌐 其他地区 (Other) 05 - 天宇
+  - 🌐 其他地区 (Other) 06 - 天宇
+  - 🌐 其他地区 (Other) 07 - 天宇
+  - 🌐 其他地区 (Other) 08 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,5 +138,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - 天宇
   - 🌐 其他地区 (Other) 03 - 天宇
   - 🌐 其他地区 (Other) 04 - 天宇
+  - 🌐 其他地区 (Other) 05 - 天宇
+  - 🌐 其他地区 (Other) 06 - 天宇
+  - 🌐 其他地区 (Other) 07 - 天宇
+  - 🌐 其他地区 (Other) 08 - 天宇
 rules:
 - MATCH,PROXIES
