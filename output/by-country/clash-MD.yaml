@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇲🇩 MD 02 - 天宇
   type: vmess
-  server: 158.173.196.79
+  server: 158.173.196.70
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -31,7 +31,7 @@ proxies:
   udp: true
 - name: 🇲🇩 MD 04 - 天宇
   type: vmess
-  server: 158.173.196.70
+  server: 158.173.196.79
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -40,6 +40,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇩 MD 05 - 天宇
+  type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.196.72
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +60,7 @@ proxy-groups:
   - 🇲🇩 MD 02 - 天宇
   - 🇲🇩 MD 03 - 天宇
   - 🇲🇩 MD 04 - 天宇
+  - 🇲🇩 MD 05 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +70,6 @@ proxy-groups:
   - 🇲🇩 MD 02 - 天宇
   - 🇲🇩 MD 03 - 天宇
   - 🇲🇩 MD 04 - 天宇
+  - 🇲🇩 MD 05 - 天宇
 rules:
 - MATCH,PROXIES
