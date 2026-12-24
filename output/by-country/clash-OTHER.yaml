@@ -6,29 +6,112 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - 天宇
   type: vless
-  server: 172.64.149.65
+  server: 104.16.230.132
   port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /AXiiovrXQp
     headers:
-      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+      Host: lay-prairie-corporation-lines.trycloudflare.com
+- name: 🌐 其他地区 (Other) 02 - 天宇
+  type: vless
+  server: 162.159.249.219
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: shazam.wbciran.com
+  network: ws
+  ws-opts:
+    path: /trn7TJz
+    headers:
+      Host: shazam.wbciran.com
+- name: 🌐 其他地区 (Other) 03 - 天宇
+  type: vmess
+  server: 104.17.147.222
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 04 - 天宇
+  type: vmess
+  server: 104.21.80.180
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 05 - 天宇
+  type: vless
+  server: eu02.123450908.xyz
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 06 - 天宇
+  type: vmess
+  server: 104.16.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🌐 其他地区 (Other) 01 - 天宇
+  - 🌐 其他地区 (Other) 02 - 天宇
+  - 🌐 其他地区 (Other) 03 - 天宇
+  - 🌐 其他地区 (Other) 04 - 天宇
+  - 🌐 其他地区 (Other) 05 - 天宇
+  - 🌐 其他地区 (Other) 06 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 (Other) 01 - 天宇
+  - 🌐 其他地区 (Other) 02 - 天宇
+  - 🌐 其他地区 (Other) 03 - 天宇
+  - 🌐 其他地区 (Other) 04 - 天宇
+  - 🌐 其他地区 (Other) 05 - 天宇
+  - 🌐 其他地区 (Other) 06 - 天宇
 rules:
 - MATCH,PROXIES

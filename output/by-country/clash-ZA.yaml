@@ -16,13 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: 217.217.207.17
 - name: 🇿🇦 ZA 02 - 天宇
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 03 - 天宇
   type: vmess
   server: 217.217.207.6
   port: 11371
@@ -33,10 +26,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇿🇦 ZA 04 - 天宇
+- name: 🇿🇦 ZA 03 - 天宇
   type: vmess
-  server: 217.217.207.15
-  port: 11371
+  server: 217.217.207.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -44,10 +37,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇿🇦 ZA 04 - 天宇
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
 - name: 🇿🇦 ZA 05 - 天宇
   type: vmess
-  server: 217.217.207.8
-  port: 1270
+  server: 217.217.207.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
