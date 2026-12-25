@@ -6,70 +6,63 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - 天宇
   type: vmess
-  server: TR.SwagVip.sbs
-  port: 11652
-  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: SwagMeli
-    headers:
-      Host: SwagMeli
-- name: 🇹🇷 土耳其 (Turkey) 02 - 天宇
-  type: vless
-  server: 162.159.249.219
-  port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: shazam.wbciran.com
-  network: ws
-  ws-opts:
-    path: /trn7TJz
-    headers:
-      Host: shazam.wbciran.com
-- name: 🇹🇷 土耳其 (Turkey) 03 - 天宇
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 02 - 天宇
   type: vmess
-  server: TR.SwagVip.sbs
-  port: 11652
-  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: SwagMeli
-    headers:
-      Host: SwagMeli
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 03 - 天宇
+  type: ss
+  server: 168.222.66.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇷 土耳其 (Turkey) 04 - 天宇
   type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: TR.SwagVip.sbs
+  port: 11652
+  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: SwagMeli
+    headers:
+      Host: SwagMeli
 - name: 🇹🇷 土耳其 (Turkey) 05 - 天宇
   type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: TR.SwagVip.sbs
+  port: 11652
+  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: SwagMeli
+    headers:
+      Host: SwagMeli
 - name: 🇹🇷 土耳其 (Turkey) 06 - 天宇
   type: vmess
   server: TR.SwagVip.sbs
@@ -87,22 +80,11 @@ proxies:
       Host: SwagMeli
 - name: 🇹🇷 土耳其 (Turkey) 07 - 天宇
   type: ss
-  server: 168.222.66.18
+  server: 168.222.66.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 08 - 天宇
-  type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -115,7 +97,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - 天宇
   - 🇹🇷 土耳其 (Turkey) 06 - 天宇
   - 🇹🇷 土耳其 (Turkey) 07 - 天宇
-  - 🇹🇷 土耳其 (Turkey) 08 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -128,6 +109,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - 天宇
   - 🇹🇷 土耳其 (Turkey) 06 - 天宇
   - 🇹🇷 土耳其 (Turkey) 07 - 天宇
-  - 🇹🇷 土耳其 (Turkey) 08 - 天宇
 rules:
 - MATCH,PROXIES
