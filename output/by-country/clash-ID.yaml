@@ -5,16 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - 天宇
-  type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: cf.0sm.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇮🇩 ID 02 - 天宇
   type: vmess
   server: 87.229.48.17
@@ -25,19 +28,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.229.48.17
+  servername: ''
 - name: 🇮🇩 ID 03 - 天宇
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.229.48.17
-- name: 🇮🇩 ID 04 - 天宇
   type: vmess
   server: 87.229.48.15
   port: 11371
@@ -47,7 +39,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇮🇩 ID 04 - 天宇
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇩 ID 05 - 天宇
   type: vmess
   server: 87.229.48.6
@@ -58,7 +61,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 06 - 天宇
   type: vmess
   server: 87.229.48.8
@@ -90,8 +93,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 09 - 天宇
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -101,8 +104,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇩 ID 10 - 天宇
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -112,7 +115,18 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 11 - 天宇
   type: vmess
-  server: 87.229.48.15
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 12 - 天宇
+  type: vmess
+  server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -121,6 +135,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇩 ID 13 - 天宇
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 14 - 天宇
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 15 - 天宇
+  type: vmess
+  server: 87.229.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -137,6 +184,10 @@ proxy-groups:
   - 🇮🇩 ID 09 - 天宇
   - 🇮🇩 ID 10 - 天宇
   - 🇮🇩 ID 11 - 天宇
+  - 🇮🇩 ID 12 - 天宇
+  - 🇮🇩 ID 13 - 天宇
+  - 🇮🇩 ID 14 - 天宇
+  - 🇮🇩 ID 15 - 天宇
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -153,5 +204,9 @@ proxy-groups:
   - 🇮🇩 ID 09 - 天宇
   - 🇮🇩 ID 10 - 天宇
   - 🇮🇩 ID 11 - 天宇
+  - 🇮🇩 ID 12 - 天宇
+  - 🇮🇩 ID 13 - 天宇
+  - 🇮🇩 ID 14 - 天宇
+  - 🇮🇩 ID 15 - 天宇
 rules:
 - MATCH,PROXIES

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇮🇪 IE 01 - 天宇",
+        "🇮🇪 IE 02 - 天宇",
+        "🇮🇪 IE 03 - 天宇",
+        "🇮🇪 IE 04 - 天宇",
+        "🇮🇪 IE 05 - 天宇",
+        "🇮🇪 IE 06 - 天宇",
+        "🇮🇪 IE 07 - 天宇",
+        "🇮🇪 IE 08 - 天宇",
+        "🇮🇪 IE 09 - 天宇",
+        "🇮🇪 IE 10 - 天宇",
+        "🇮🇪 IE 11 - 天宇",
+        "🇮🇪 IE 12 - 天宇"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇮🇪 IE 01 - 天宇",
+        "🇮🇪 IE 02 - 天宇",
+        "🇮🇪 IE 03 - 天宇",
+        "🇮🇪 IE 04 - 天宇",
+        "🇮🇪 IE 05 - 天宇",
+        "🇮🇪 IE 06 - 天宇",
+        "🇮🇪 IE 07 - 天宇",
+        "🇮🇪 IE 08 - 天宇",
+        "🇮🇪 IE 09 - 天宇",
+        "🇮🇪 IE 10 - 天宇",
+        "🇮🇪 IE 11 - 天宇",
+        "🇮🇪 IE 12 - 天宇"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
